@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="378" viewBox="0 0 1200 378">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#222"/></marker></defs>
+<rect width="1200" height="378" fill="white"/>
+<rect x="25" y="78" width="214" height="113" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="132.0" y="118.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">RGB 张量</text>
+<text x="132.0" y="150.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">3 × 128 × 128</text>
+<rect x="292" y="78" width="256" height="113" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="420.0" y="118.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">卷积块 1、2、3</text>
+<text x="420.0" y="150.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">16 → 32 → 64 通道</text>
+<rect x="602" y="78" width="246" height="113" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="725.0" y="118.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">自适应平均池化</text>
+<text x="725.0" y="150.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">64 × 4 × 4</text>
+<rect x="900" y="78" width="270" height="113" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="1035.0" y="118.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">分类头</text>
+<text x="1035.0" y="150.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">1024 → 128 → 11</text>
+<polyline points="239,135 292,135" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="548,135 602,135" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="848,135 900,135" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="419,191 419,251" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round"/>
+<rect x="115" y="251" width="606" height="71" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="418.0" y="286.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">每块依次为 Conv 3×3、BN、ReLU、MaxPool 2×2</text>
+<text x="1034" y="222" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">输出 11 个 logits</text>
+<text x="600" y="356" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">二值门控采用独立权重与 1 维输出，按开发集分别标定。</text>
+</svg>

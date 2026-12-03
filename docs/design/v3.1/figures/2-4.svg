@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="634" viewBox="0 0 1200 634">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#222"/></marker></defs>
+<rect width="1200" height="634" fill="white"/>
+<rect x="26" y="78" width="180" height="66" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="116.0" y="111.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">E3 学生</text>
+<rect x="26" y="449" width="180" height="68" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="116.0" y="483.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">4 练习与复核</text>
+<polyline points="518,73 818,73" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round"/>
+<polyline points="518,126 818,126" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round"/>
+<text x="668.0" y="99.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">D2 模型及配置版本</text>
+<ellipse cx="329.5" cy="316.0" rx="101.5" ry="59.0" fill="#f7f7f7" stroke="#222" stroke-width="2.5"/>
+<text x="329.5" y="300.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">3.1</text>
+<text x="329.5" y="332.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">校验与预处理</text>
+<ellipse cx="618.5" cy="316.0" rx="101.5" ry="59.0" fill="#f7f7f7" stroke="#222" stroke-width="2.5"/>
+<text x="618.5" y="300.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">3.2</text>
+<text x="618.5" y="332.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">门控与分类</text>
+<ellipse cx="937.0" cy="316.0" rx="111.0" ry="59.0" fill="#f7f7f7" stroke="#222" stroke-width="2.5"/>
+<text x="937.0" y="300.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">3.3</text>
+<text x="937.0" y="332.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">汇聚与生成事件</text>
+<rect x="974" y="484" width="200" height="68" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="1074.0" y="518.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">4 练习与复核</text>
+<polyline points="206,108 326,108 326,257" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="267" y="81" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="21" font-weight="400" fill="#191919">摄像帧</text>
+<polyline points="206,481 326,481 326,375" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="263" y="506" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="21" font-weight="400" fill="#191919">识别请求</text>
+<polyline points="431,316 517,316" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="474" y="251.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#191919">帧上下文</text>
+<text x="474" y="278.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#191919">+ ROI 张量</text>
+<polyline points="667,126 667,221 621,221 621,257" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="724" y="176" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="21" font-weight="400" fill="#191919">模型包</text>
+<polyline points="720,316 826,316" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="770" y="251.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#191919">帧上下文</text>
+<text x="770" y="278.5" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#191919">+ 分数及时间</text>
+<polyline points="365,367 365,446 871,446 871,365" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="624" y="422" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="21" font-weight="400" fill="#191919">帧上下文及预处理异常</text>
+<polyline points="971,371 971,432 1074,432 1074,484" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1081" y="409" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="21" font-weight="400" fill="#191919">识别事件</text>
+<text x="600" y="600" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">父级边界流保持不变。加工之间传递数据字段，控制条件见状态图。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="688" viewBox="0 0 1200 688">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#222"/></marker></defs>
+<rect width="1200" height="688" fill="white"/>
+<rect x="460" y="61" width="283" height="70" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="601.5" y="96.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">摄像头关闭</text>
+<rect x="460" y="199" width="283" height="70" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="601.5" y="234.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">等待合格帧</text>
+<rect x="460" y="338" width="283" height="70" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="601.5" y="373.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">稳定观察</text>
+<rect x="460" y="488" width="283" height="70" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="601.5" y="523.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">候选待确认</text>
+<rect x="913" y="488" width="245" height="70" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="1035.5" y="523.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">冷却</text>
+<rect x="30" y="338" width="275" height="70" rx="15" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="167.5" y="373.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">本题转人工</text>
+<circle cx="601" cy="23" r="10" fill="#222"/>
+<polyline points="601,33 601,61" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="601,131 601,199" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="801" y="165" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">明确启用 [当前题次及包就绪]</text>
+<polyline points="550,269 550,338" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="444" y="302" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#191919">合格帧 / 开始观察</text>
+<polyline points="666,338 666,269" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="791" y="301" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#191919">无效帧 / 清空窗口</text>
+<polyline points="460,372 305,372" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="380" y="348" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#191919">第 2 次失败</text>
+<polyline points="600,408 600,488" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="752" y="449" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">稳定达标 / 发布候选</text>
+<polyline points="460,530 168,530 168,408" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="318" y="503" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#191919">累计两次失败 / 转人工</text>
+<polyline points="743,526 913,526" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="835" y="502" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#191919">确认或首次失败</text>
+<polyline points="1039,488 1039,235 743,235" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="996" y="195" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#191919">连续无效达到 300 ms</text>
+<polyline points="460,232 162,232 162,96 460,96" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="298" y="67" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#191919">失效事件 / 清状态、递增世代</text>
+<text x="597" y="611" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">全局失效事件包括关相机、暂停、切题、换包、退出及教师结束自动建议。</text>
+<text x="597" y="650" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">暂停恢复保持摄像关闭。迟到、乱序与重复结果丢弃，业务题次可继续。</text>
+</svg>

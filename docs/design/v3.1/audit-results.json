@@ -1,0 +1,114 @@
+{
+  "baseline": "8cb472573907bfb860d17bad903d45bedf810e98",
+  "scope": "committed 0–10 folders, aggregates only",
+  "tracked_under_raw": 717,
+  "images": 716,
+  "bytes": 832385560,
+  "decodable": 716,
+  "decode_errors": 0,
+  "formats": {
+    "JPEG": 682,
+    "MPO": 26,
+    "PNG": 8
+  },
+  "width_range": [
+    810,
+    5712
+  ],
+  "height_range": [
+    967,
+    5824
+  ],
+  "multi_image_files": 26,
+  "decoded_frames": 742,
+  "exif_files": 215,
+  "gps_tag_files": 0,
+  "xmp_files": 36,
+  "app13_files": 0,
+  "sha256_unique": 716,
+  "sha256_duplicate_groups": 0,
+  "sha256_cross_folder_groups": 0,
+  "near_duplicate_nonidentical_pairs": 10,
+  "near_duplicate_cross_folder_pairs": 10,
+  "dhash_hamming_threshold": 4,
+  "legacy_metadata_rows": 0,
+  "folders": {
+    "0": {
+      "files": 64,
+      "decodable": 64,
+      "distinct_sha256": 64,
+      "with_exif": 14,
+      "with_gps_tag": 0
+    },
+    "1": {
+      "files": 68,
+      "decodable": 68,
+      "distinct_sha256": 68,
+      "with_exif": 12,
+      "with_gps_tag": 0
+    },
+    "2": {
+      "files": 68,
+      "decodable": 68,
+      "distinct_sha256": 68,
+      "with_exif": 15,
+      "with_gps_tag": 0
+    },
+    "3": {
+      "files": 79,
+      "decodable": 79,
+      "distinct_sha256": 79,
+      "with_exif": 33,
+      "with_gps_tag": 0
+    },
+    "4": {
+      "files": 67,
+      "decodable": 67,
+      "distinct_sha256": 67,
+      "with_exif": 17,
+      "with_gps_tag": 0
+    },
+    "5": {
+      "files": 69,
+      "decodable": 69,
+      "distinct_sha256": 69,
+      "with_exif": 17,
+      "with_gps_tag": 0
+    },
+    "6": {
+      "files": 69,
+      "decodable": 69,
+      "distinct_sha256": 69,
+      "with_exif": 17,
+      "with_gps_tag": 0
+    },
+    "7": {
+      "files": 42,
+      "decodable": 42,
+      "distinct_sha256": 42,
+      "with_exif": 25,
+      "with_gps_tag": 0
+    },
+    "8": {
+      "files": 85,
+      "decodable": 85,
+      "distinct_sha256": 85,
+      "with_exif": 25,
+      "with_gps_tag": 0
+    },
+    "9": {
+      "files": 69,
+      "decodable": 69,
+      "distinct_sha256": 69,
+      "with_exif": 19,
+      "with_gps_tag": 0
+    },
+    "10": {
+      "files": 36,
+      "decodable": 36,
+      "distinct_sha256": 36,
+      "with_exif": 21,
+      "with_gps_tag": 0
+    }
+  }
+}
