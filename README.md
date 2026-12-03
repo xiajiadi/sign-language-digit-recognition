@@ -10,7 +10,7 @@
 - `data/splits/`：训练、开发、测试集划分清单
 - `data/metadata.csv`：样本登记模板
 - `docs/standards/`：规范出处与可公开引用的资料
-- `docs/`：课程设计文档
+- [`docs/`：课程设计文档与软件工程设计报告 v3.0 定稿](docs/README.md)
 - `src/`：数据处理、训练及推理代码
 - `models/`：模型说明、权重下载链接
 - `experiments/`：实验配置、指标和结果
