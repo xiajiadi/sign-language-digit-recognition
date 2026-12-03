@@ -1,0 +1,1059 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sign-language-digit-recognition:dataset:3.1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "3.1"
+    },
+    "participant_registry": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/participant_registry"
+      }
+    },
+    "capture_registry": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/capture_registry"
+      }
+    },
+    "sample_manifest": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sample_manifest"
+      }
+    },
+    "consent_ledger": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/consent_ledger"
+      }
+    },
+    "action_labels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/action_labels"
+      }
+    },
+    "annotation_log": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/annotation_log"
+      }
+    },
+    "segment_manifest": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/segment_manifest"
+      }
+    },
+    "dataset_registry": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dataset_registry"
+      }
+    },
+    "split_manifest": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/split_manifest"
+      }
+    },
+    "model_registry": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/model_registry"
+      }
+    }
+  },
+  "required": [
+    "version",
+    "participant_registry",
+    "capture_registry",
+    "sample_manifest",
+    "consent_ledger",
+    "action_labels",
+    "annotation_log",
+    "segment_manifest",
+    "dataset_registry",
+    "split_manifest",
+    "model_registry"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "participant_registry": {
+      "type": "object",
+      "properties": {
+        "signer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "age_band": {
+          "enum": [
+            "adult",
+            "under14",
+            "minor14to17",
+            "unknown"
+          ]
+        },
+        "identity_state": {
+          "enum": [
+            "verified",
+            "unknown"
+          ]
+        },
+        "evidence_ref": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "signer_id",
+        "age_band",
+        "identity_state",
+        "evidence_ref"
+      ],
+      "additionalProperties": false
+    },
+    "capture_registry": {
+      "type": "object",
+      "properties": {
+        "capture_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "signer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "collector_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "captured_on": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "capture_id",
+        "signer_id",
+        "collector_id",
+        "captured_on"
+      ],
+      "additionalProperties": false
+    },
+    "sample_manifest": {
+      "type": "object",
+      "properties": {
+        "sample_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "signer_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "media_type": {
+          "enum": [
+            "still",
+            "clip",
+            "unknown"
+          ]
+        },
+        "uri": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_./-]{0,255}$"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parent_sample_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "digit": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "variant": {
+          "anyOf": [
+            {
+              "enum": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hand": {
+          "enum": [
+            "L",
+            "R",
+            "U"
+          ]
+        },
+        "palm": {
+          "enum": [
+            "in",
+            "out",
+            "back",
+            "U"
+          ]
+        },
+        "orientation": {
+          "enum": [
+            "upright",
+            "horizontal",
+            "oblique",
+            "U"
+          ]
+        },
+        "lighting": {
+          "enum": [
+            "normal",
+            "dim",
+            "backlit",
+            "U"
+          ]
+        },
+        "background": {
+          "enum": [
+            "plain",
+            "busy",
+            "U"
+          ]
+        },
+        "distance_cm": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "angle": {
+          "enum": [
+            "frontal",
+            "oblique",
+            "U"
+          ]
+        },
+        "device": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "qc_status": {
+          "enum": [
+            "accepted",
+            "hold",
+            "rejected"
+          ]
+        },
+        "consent_ref": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "review_state": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "spec_ver": {
+          "anyOf": [
+            {
+              "enum": [
+                "3.1"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dup_group": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "remarks": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "collector_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_type": {
+          "enum": [
+            "original",
+            "derived",
+            "unknown"
+          ]
+        },
+        "sample_kind": {
+          "enum": [
+            "target",
+            "negative",
+            "transition",
+            "unknown"
+          ]
+        },
+        "source_ref": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "storage": {
+          "enum": [
+            "controlled",
+            "quarantine"
+          ]
+        },
+        "exif_status": {
+          "enum": [
+            "clean",
+            "detected",
+            "unknown"
+          ]
+        },
+        "privacy_review": {
+          "enum": [
+            "clean",
+            "detected",
+            "unknown"
+          ]
+        },
+        "source_segment_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "sample_id",
+        "signer_id",
+        "capture_id",
+        "media_type",
+        "uri",
+        "sha256",
+        "parent_sample_id",
+        "digit",
+        "variant",
+        "hand",
+        "palm",
+        "orientation",
+        "lighting",
+        "background",
+        "distance_cm",
+        "angle",
+        "device",
+        "qc_status",
+        "consent_ref",
+        "review_state",
+        "spec_ver",
+        "dup_group",
+        "remarks",
+        "collector_id",
+        "source_type",
+        "sample_kind",
+        "source_ref",
+        "storage",
+        "exif_status",
+        "privacy_review",
+        "source_segment_id"
+      ],
+      "additionalProperties": false
+    },
+    "consent_ledger": {
+      "type": "object",
+      "properties": {
+        "consent_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "signer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "age_band": {
+          "enum": [
+            "adult",
+            "under14",
+            "minor14to17",
+            "unknown"
+          ]
+        },
+        "authorized_by": {
+          "enum": [
+            "self",
+            "guardian",
+            "unknown"
+          ]
+        },
+        "purpose": {
+          "enum": [
+            "capture",
+            "train",
+            "child_pilot",
+            "public_display",
+            "public_distribution",
+            "model_release"
+          ]
+        },
+        "scope": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "consent_doc_ref": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "policy_ver": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verified_on": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "verified_by": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "active",
+            "denied",
+            "expired",
+            "withdrawn"
+          ]
+        },
+        "expires_on": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "withdrawn_on": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "processed_on": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effective_on": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "consent_id",
+        "signer_id",
+        "age_band",
+        "authorized_by",
+        "purpose",
+        "scope",
+        "consent_doc_ref",
+        "policy_ver",
+        "verified_on",
+        "verified_by",
+        "status",
+        "expires_on",
+        "withdrawn_on",
+        "processed_on",
+        "notes",
+        "effective_on"
+      ],
+      "additionalProperties": false
+    },
+    "action_labels": {
+      "type": "object",
+      "properties": {
+        "label_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "digit": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "variant": {
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "spec_ver": {
+          "enum": [
+            "3.1"
+          ]
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "review_state": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        }
+      },
+      "required": [
+        "label_id",
+        "digit",
+        "variant",
+        "spec_ver",
+        "source_ref",
+        "review_state"
+      ],
+      "additionalProperties": false
+    },
+    "annotation_log": {
+      "type": "object",
+      "properties": {
+        "annotation_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "sample_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "label_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "segment_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sample_kind": {
+          "enum": [
+            "target",
+            "negative",
+            "transition",
+            "unknown"
+          ]
+        },
+        "review_state": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "reviewed_on": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "annotation_id",
+        "sample_id",
+        "label_id",
+        "segment_id",
+        "sample_kind",
+        "review_state",
+        "reviewer_id",
+        "reviewed_on"
+      ],
+      "additionalProperties": false
+    },
+    "segment_manifest": {
+      "type": "object",
+      "properties": {
+        "sample_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "segment_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "t0_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "t1_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "segment_kind": {
+          "enum": [
+            "stable",
+            "transition",
+            "no_hand",
+            "other"
+          ]
+        },
+        "digit": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "variant": {
+          "anyOf": [
+            {
+              "enum": [
+                "A",
+                "B"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hand": {
+          "enum": [
+            "L",
+            "R",
+            "U"
+          ]
+        },
+        "review_state": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "annotator_1": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "annotator_2": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "remarks": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "sample_id",
+        "segment_id",
+        "t0_ms",
+        "t1_ms",
+        "segment_kind",
+        "digit",
+        "variant",
+        "hand",
+        "review_state",
+        "annotator_1",
+        "annotator_2",
+        "remarks"
+      ],
+      "additionalProperties": false
+    },
+    "dataset_registry": {
+      "type": "object",
+      "properties": {
+        "dataset_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "spec_ver": {
+          "enum": [
+            "3.1"
+          ]
+        },
+        "state": {
+          "enum": [
+            "draft",
+            "frozen",
+            "withdrawn"
+          ]
+        },
+        "manifest_hash": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "frozen_on": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "dataset_id",
+        "spec_ver",
+        "state",
+        "manifest_hash",
+        "frozen_on"
+      ],
+      "additionalProperties": false
+    },
+    "split_manifest": {
+      "type": "object",
+      "properties": {
+        "dataset_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "sample_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "signer_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "dup_group": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "split": {
+          "enum": [
+            "train",
+            "dev",
+            "test"
+          ]
+        },
+        "spec_ver": {
+          "enum": [
+            "3.1"
+          ]
+        },
+        "consent_check_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "train_consent_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        }
+      },
+      "required": [
+        "dataset_id",
+        "sample_id",
+        "signer_id",
+        "dup_group",
+        "sha256",
+        "split",
+        "spec_ver",
+        "consent_check_date",
+        "train_consent_id"
+      ],
+      "additionalProperties": false
+    },
+    "model_registry": {
+      "type": "object",
+      "properties": {
+        "model_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "dataset_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "model_role": {
+          "enum": [
+            "classifier",
+            "gate",
+            "package"
+          ]
+        },
+        "package_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "state": {
+          "enum": [
+            "draft",
+            "internal",
+            "published",
+            "suspended"
+          ]
+        },
+        "code_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40,64}$"
+        },
+        "preprocess_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "threshold_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        },
+        "label_map_ref": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"
+        }
+      },
+      "required": [
+        "model_id",
+        "dataset_id",
+        "model_role",
+        "package_hash",
+        "state",
+        "code_sha",
+        "preprocess_ref",
+        "threshold_ref",
+        "label_map_ref"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

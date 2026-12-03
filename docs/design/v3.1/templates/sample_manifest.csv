@@ -1,0 +1,1 @@
+﻿sample_id,signer_id,capture_id,media_type,uri,sha256,parent_sample_id,digit,variant,hand,palm,orientation,lighting,background,distance_cm,angle,device,qc_status,consent_ref,review_state,spec_ver,dup_group,remarks,collector_id,source_type,sample_kind,source_ref,storage,exif_status,privacy_review,source_segment_id

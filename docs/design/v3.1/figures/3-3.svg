@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#222"/></marker></defs>
+<rect width="1200" height="690" fill="white"/>
+<rect x="18" y="20" width="238" height="60" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="137.0" y="50.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">相机 / 题次控制</text>
+<polyline points="137,80 137,631" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="319" y="20" width="238" height="60" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="438.0" y="50.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">3.1 与 3.2</text>
+<polyline points="438,80 438,631" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="634" y="20" width="238" height="60" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="753.0" y="50.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">3.3 识别汇聚</text>
+<polyline points="753,80 753,631" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<rect x="933" y="20" width="238" height="60" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="1052.0" y="50.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">UI 与人工复核</text>
+<polyline points="1052,80 1052,631" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<polyline points="137,146 438,146" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="287.5" y="124" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">Frame C1，t_mono_ms</text>
+<polyline points="438,255 753,255" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="595.5" y="233" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">StageResult 保留 C1 与推理时刻</text>
+<polyline points="753,374 1052,374" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="902.5" y="352" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">候选及过期点</text>
+<polyline points="1052,439 753,439" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="902.5" y="417" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">确认请求，校验事件</text>
+<polyline points="137,493 753,493" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="445.0" y="471" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">切题 / 关闭，世代更新 C2</text>
+<polyline points="753,550 1052,550" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="902.5" y="528" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">撤销 C1 候选，UI 切换到 C2</text>
+<polyline points="438,606 753,606" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="595.5" y="584" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#191919">迟到的 C1 结果</text>
+<text x="748" y="656" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" fill="#191919">C1 与 C2 不匹配，丢弃</text>
+<text x="1047" y="401" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#191919">UI 接收计时</text>
+</svg>

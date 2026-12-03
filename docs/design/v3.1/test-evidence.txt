@@ -1,0 +1,65 @@
+Design candidate v3.1
+Input repository commit: 8cb472573907bfb860d17bad903d45bedf810e98
+Runtime: Python 3.12.16
+Command (from docs/design/v3.1): PYTHONPATH=reference python -m unittest discover -s tests -v
+Scope: synthetic reference contract, provenance, governance, DFD and recognition.
+
+test_ambiguous_ledger_fails_closed (test_data_contract.ContractTests.test_ambiguous_ledger_fails_closed) ... ok
+test_bad_shape_does_not_echo_evidence (test_data_contract.ContractTests.test_bad_shape_does_not_echo_evidence) ... ok
+test_exact_and_near_duplicates_cannot_cross_split (test_data_contract.ContractTests.test_exact_and_near_duplicates_cannot_cross_split) ... ok
+test_fixture_and_blank_templates (test_data_contract.ContractTests.test_fixture_and_blank_templates) ... ok
+test_frozen_dataset_detects_tampering (test_data_contract.ContractTests.test_frozen_dataset_detects_tampering) ... ok
+test_lineage_cycle_and_participant_change (test_data_contract.ContractTests.test_lineage_cycle_and_participant_change) ... ok
+test_migration_drops_invalid_and_duplicate_paths (test_data_contract.ContractTests.test_migration_drops_invalid_and_duplicate_paths) ... ok
+test_migration_never_infers_signer_label_or_rights (test_data_contract.ContractTests.test_migration_never_infers_signer_label_or_rights) ... ok
+test_no_historical_label_without_annotations (test_data_contract.ContractTests.test_no_historical_label_without_annotations) ... ok
+test_reject_path_traversal (test_data_contract.ContractTests.test_reject_path_traversal) ... ok
+test_reject_unsupported_variant (test_data_contract.ContractTests.test_reject_unsupported_variant) ... ok
+test_same_person_different_folders_cannot_cross_split (test_data_contract.ContractTests.test_same_person_different_folders_cannot_cross_split) ... ok
+test_transition_cannot_have_digit_or_variant (test_data_contract.ContractTests.test_transition_cannot_have_digit_or_variant) ... ok
+test_context_to_level0_boundary_balanced (test_dfd.DfdTests.test_context_to_level0_boundary_balanced) ... ok
+test_no_direct_external_store_or_blackhole (test_dfd.DfdTests.test_no_direct_external_store_or_blackhole) ... ok
+test_printable_figures_agree_on_boundary_labels (test_dfd.DfdTests.test_printable_figures_agree_on_boundary_labels) ... ok
+test_process3_edge_balance (test_dfd.DfdTests.test_process3_edge_balance) ... ok
+test_append_only_withdrawal_blocks_current_not_historical (test_governance.GovernanceTests.test_append_only_withdrawal_blocks_current_not_historical) ... ok
+test_approved_retention_blocks_train_and_returns_only_plan (test_governance.GovernanceTests.test_approved_retention_blocks_train_and_returns_only_plan) ... ok
+test_feedback_permissions_default_deny (test_governance.GovernanceTests.test_feedback_permissions_default_deny) ... ok
+test_incident_plan_is_ordered (test_governance.GovernanceTests.test_incident_plan_is_ordered) ... ok
+test_past_consent_expires (test_governance.GovernanceTests.test_past_consent_expires) ... ok
+test_published_sample_permissions_are_still_checked (test_governance.GovernanceTests.test_published_sample_permissions_are_still_checked) ... ok
+test_retention_proposal_does_not_trigger_deletion (test_governance.GovernanceTests.test_retention_proposal_does_not_trigger_deletion) ... ok
+test_synthetic_metadata_only_and_unreadable_file (test_governance.GovernanceTests.test_synthetic_metadata_only_and_unreadable_file) ... ok
+test_unverified_collection_stops (test_governance.GovernanceTests.test_unverified_collection_stops) ... ok
+test_uses_are_independent (test_governance.GovernanceTests.test_uses_are_independent) ... ok
+test_withdrawal_follows_descendants_and_respects_hold (test_governance.GovernanceTests.test_withdrawal_follows_descendants_and_respects_hold) ... ok
+test_3_1_rejection_keeps_source_context (test_recognition.RecognitionContractTests.test_3_1_rejection_keeps_source_context) ... ok
+test_candidate_carries_three_distinct_clock_points (test_recognition.RecognitionContractTests.test_candidate_carries_three_distinct_clock_points) ... ok
+test_close_invalidates_both_result_and_drawn_candidate (test_recognition.RecognitionContractTests.test_close_invalidates_both_result_and_drawn_candidate) ... ok
+test_confirmation_is_idempotent_and_conflicting_retry_fails (test_recognition.RecognitionContractTests.test_confirmation_is_idempotent_and_conflicting_retry_fails) ... ok
+test_end_clears_default_runtime_store (test_recognition.RecognitionContractTests.test_end_clears_default_runtime_store) ... ok
+test_late_after_cut_is_discarded (test_recognition.RecognitionContractTests.test_late_after_cut_is_discarded) ... ok
+test_late_ui_reception_and_duplicate_ui_events (test_recognition.RecognitionContractTests.test_late_ui_reception_and_duplicate_ui_events) ... ok
+test_math_and_teacher_sign_conclusions_are_independent (test_recognition.RecognitionContractTests.test_math_and_teacher_sign_conclusions_are_independent) ... ok
+test_model_switch_invalidates_every_inflight_frame (test_recognition.RecognitionContractTests.test_model_switch_invalidates_every_inflight_frame) ... ok
+test_modified_frame_context_and_stale_time_are_rejected (test_recognition.RecognitionContractTests.test_modified_frame_context_and_stale_time_are_rejected) ... ok
+test_out_of_order_and_duplicate_results_discarded (test_recognition.RecognitionContractTests.test_out_of_order_and_duplicate_results_discarded) ... ok
+test_pause_resume_keeps_camera_closed_and_rejects_old_epoch (test_recognition.RecognitionContractTests.test_pause_resume_keeps_camera_closed_and_rejects_old_epoch) ... ok
+test_wait_timeout_enters_manual_review (test_recognition.RecognitionContractTests.test_wait_timeout_enters_manual_review) ... ok
+test_class_change_restarts_observation (test_window_policy.WindowTests.test_class_change_restarts_observation) ... ok
+test_cooldown_requires_continuous_release (test_window_policy.WindowTests.test_cooldown_requires_continuous_release) ... ok
+test_emit_only_after_stable_window_and_once (test_window_policy.WindowTests.test_emit_only_after_stable_window_and_once) ... ok
+test_gap_restarts_observation (test_window_policy.WindowTests.test_gap_restarts_observation) ... ok
+test_low_confidence_and_non_target_never_emit (test_window_policy.WindowTests.test_low_confidence_and_non_target_never_emit) ... ok
+test_new_attempt_resets_failures_and_candidate (test_window_policy.WindowTests.test_new_attempt_resets_failures_and_candidate) ... ok
+test_stale_epoch_and_frame_do_not_emit (test_window_policy.WindowTests.test_stale_epoch_and_frame_do_not_emit) ... ok
+test_two_failures_enter_review (test_window_policy.WindowTests.test_two_failures_enter_review) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.129s
+
+OK
+
+Separate read-only audit: 716/716 image files decoded, 742 image frames.
+Report validation: 46 PDF pages/46 expected, 16 figure placements, 14 editable SVG,
+39 Word tables, 42 verified TOC destinations, 45 external links.
+Model training, camera integration, children and classroom outcomes were not evaluated.

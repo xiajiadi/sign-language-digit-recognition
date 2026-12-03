@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="604" viewBox="0 0 1200 604">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8Z" fill="#222"/></marker></defs>
+<rect width="1200" height="604" fill="white"/>
+<rect x="35" y="79" width="195" height="86" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="132.5" y="122.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">E1 采集参与者</text>
+<rect x="35" y="426" width="195" height="86" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="132.5" y="469.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="23" font-weight="400" fill="#191919">E4 项目人员</text>
+<rect x="960" y="79" width="207" height="86" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="1063.5" y="122.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">E3 学生</text>
+<rect x="960" y="426" width="207" height="86" rx="0" fill="white" stroke="#222" stroke-width="2.4"/>
+<text x="1063.5" y="469.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#191919">E2 教师</text>
+<ellipse cx="596.0" cy="297.0" rx="130.0" ry="76.0" fill="#f7f7f7" stroke="#222" stroke-width="2.5"/>
+<text x="596.0" y="280.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="25" font-weight="400" fill="#191919">0</text>
+<text x="596.0" y="314.0" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="25" font-weight="400" fill="#191919">数字手语学习系统</text>
+<polyline points="230,100 550,100 550,228" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="398" y="77" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">样本、授权信息及撤回请求</text>
+<polyline points="480,269 337,269 337,145 230,145" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="390" y="245" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">受理回执</text>
+<polyline points="230,483 550,483 550,366" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="390" y="507" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">盘点或实验配置</text>
+<polyline points="480,325 339,325 339,444 230,444" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="393" y="350" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">盘点与评估报告</text>
+<polyline points="960,100 640,100 640,228" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="801" y="77" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">练习应答、摄像帧与选择</text>
+<polyline points="710,269 850,269 850,145 960,145" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="811" y="245" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">题目与练习反馈</text>
+<polyline points="960,483 640,483 640,366" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="804" y="507" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">任务设置与人工确认</text>
+<polyline points="710,325 850,325 850,444 960,444" fill="none" stroke="#222" stroke-width="2.15" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="831" y="350" text-anchor="middle" dominant-baseline="central" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#191919">会话摘要与待确认事件</text>
+</svg>
