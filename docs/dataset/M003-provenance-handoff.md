@@ -1,51 +1,114 @@
-# M003 采集与历史溯源交接（2026-12-04）
+# M003 数据采集与溯源交付（2026-12-04）
 
-状态：采集、来源重建及参与者意图类别确认完成（RUN03）。数据治理准入尚未完成。本提交仅公开脱敏工程记录和汇总统计，不包含样本级台账、参与者身份映射、授权原件、精确拍摄时间、原始/派生图片或缩略图。
+本文件汇总 RUN01–RUN04 的工程记录、统计、校验和交接。替代 PR #8 中单独的 JSON/Python 辅助文件；本次只保留照片目录、完整模板登记表和本 Markdown 三项交付。
 
-## 输入与范围
+## 1. 交付与状态
 
-- 工程输入：main `b6cfc5b766a20f357179b3a228f6703c2d55372d`。v3.0 为正式设计基线，v3.1 为候选设计基线。
-- 本次仅登记 M003 贡献的 111 张本地 JPEG，不重新登记仓库此前的 716 个图片条目。
-- 依据：[协作规范](../../CONTRIBUTING.md)、[数据集阶段指令](../agents/dataset/AGENTS.md)、[治理设计](../design/v3.1/data-governance.md)、[原始样本目录规则](../../data/raw/README.md)。
+- [110 张公开照片](../../data/intake/M003/)：按参与者确认的意图数字 0–10 分目录；文件名为唯一临时样本 ID。独立标注未完成，放入 intake 而不是已审核 raw；暂不得训练。
+- [完整溯源登记表](M003-provenance-register.xlsx)：沿用 v1.0 五张工作表和 13/13/8 正式字段；111 行原件台账（110 个公开副本、1 个排除原件），1 行推定会次、全部处理日志。原始 SHA-256 与公开副本 SHA-256 分开，公开路径及本人确认数字在 notes 中。原始文件名含精确拍摄时间，公开表用可由受控完整台账解析的逻辑 URI，原件实际相对路径留在本地。无新增正式字段。工作簿继承此前按实际上传模板结构重建的兼容版本，而不是原始模板二进制。
+- 真实参与者1人，来源全部确认；本人已分别声明同意训练和公开分发并明确要求本次公开提交。正式授权证据、保留期限、独立专业标注和质量验收尚未核验；不宣称 G1 通过。参与者 ID、批次 ID 和样本 ID 仍是临时编号，后续由组长统一分配。
+- 原始照片保留不变；公开照片为派生副本，非原始字节文件。所有原件含 GPS EXIF 标记，公开副本无 EXIF/GPS/XMP，长边不超过1600像素，JPEG quality=92。发现屏幕资料及聊天列表的图片以人工近似多边形遮挡屏幕区域并尽量保护手形；这并非正式数据清洗或独立隐私验收。公开副本供后续审核。
 
-## 实际结果
+## 2. 处理历史
 
-| 指标 | 结果 |
-| --- | ---: |
-| 原始照片 / 来源已确认 | 111 / 111 |
-| 实际参与者 | 1 |
-| 推定采集会次 | 1 |
-| 参与者确认意图类别 | 110 |
-| 无有效手形废片 | 1（排除但保留原件） |
-| 独立标注复核完成 | 0 |
-| 待质量审核 | 110 |
-| SHA-256 完整性复核一致 | 111 |
-| 精确重复组 | 0 |
-| 64-bit dHash 汉明距离 ≤5 的非精确重复候选对 | 0 |
-| 全图低清晰度筛查候选 | 2 |
-| 含 GPS EXIF 标记 | 111 |
-| 与输入提交的 716 个仓库原图条目 Git blob 完全相同 | 0 |
-| 正式训练准入 | 0 |
+- RUN01：递归扫描111张 JPEG；Pillow 解码、原图 SHA-256、64-bit dHash（汉明距离 ≤5），没有精确重复组或阈值内近重复对；低清晰度筛查2张（384像素缩小灰度图，拉普拉斯方差阈值20）。7个时间候选段（相邻 EXIF 拍摄间隔 ≥20 秒）；仅启发式，不用于身份识别。与当时 main 716 个原图条目做 Git blob 精确比对，0匹配。
+- RUN02：M003 确认本人采集、本人提供、成年；合并为一个推定会次。Agent 观察缩略图与0–10拍摄顺序，110个候选标签，1张无可辨认手形。训练和公开分发本人分别声明同意。
+- RUN03：M003 确认全部110个意图标签，明确复核3张7和2张10的拍摄意图；S000011 废片 reject/invalid，原件保留；S000026 数字1较模糊，保留待审核。111个原始哈希复算一致，18条日志。独立标注、核验标签及标注者未填。
+- RUN04：按负责人要求补充110张照片和完整工作簿，将杂项统一纳入此文件。公开图去除元数据和可见屏幕内容，保留原始/公开哈希映射；不上传废片、私人聊天记录、授权原件、精确拍摄时间、私密路径、受控证据或缩略图。受控完整原始台账及各轮脚本仍在贡献者本地。
 
-类别统计（参与者确认拍摄意图，非独立审核真值）：
+## 3. 实际统计（JSON）
 
-| 数字 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 合计 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 数量 | 10 | 15 | 10 | 11 | 10 | 8 | 10 | 12 | 7 | 6 | 11 | 110 |
+```json
+{
+  "input_commit": "b729b87147c3d4c7ad12b6bcd93f1fd3bc1e53c5",
+  "audit_run": "RUN04",
+  "original_count": 111,
+  "public_photo_count": 110,
+  "excluded": 1,
+  "participants": 1,
+  "inferred_batches": 1,
+  "source_confirmed": 111,
+  "participant_confirmed_labels": 110,
+  "class_counts": {
+    "0": 10,
+    "1": 15,
+    "2": 10,
+    "3": 11,
+    "4": 10,
+    "5": 8,
+    "6": 10,
+    "7": 12,
+    "8": 7,
+    "9": 6,
+    "10": 11
+  },
+  "independent_verified": 0,
+  "quality_pending": 110,
+  "formal_training_eligible": 0,
+  "metadata_removed": 110,
+  "screen_masks": 20,
+  "original_hashes_rechecked": 111,
+  "prior_exact_duplicate_groups": 0,
+  "prior_dhash_pairs_le5": 0,
+  "processing_log_entries": 21,
+  "public_workbook_sha256": "2037f56c7a1f598a99b9609a878e1cc8aa3629fb5acbf49adb131fa413ba96a3",
+  "public_image_bytes": 25989157
+}
+```
 
-## 过程、决策与证据
+类别数量：0=10、1=15、2=10、3=11、4=10、5=8、6=10、7=12、8=7、9=6、10=11，合计110。此处均为本人确认的拍摄意图，并非独立标注真值。
 
-1. RUN01：递归扫描、解码及 SHA-256；提取 EXIF 原始时间、设备型号及 GPS 字段存在性（不提取坐标）；通过全图 64-bit dHash 计算两两距离；缩小灰度图后以拉普拉斯方差低于 20 作为低清晰度筛查提示。使用同设备、相邻 EXIF 时间间隔 ≥20 秒产生 7 个候选时间段。该规则是本次启发式，不能认定参与者身份。对仓库当前树的 Git blob 内容匹配检查不等同于历史全部提交或语义近重复检测。
-2. RUN02：贡献者确认全部为一位成年参与者自行采集，合并为一个推定会次，原始时间段保留映射。通过缩略图人工可见手形（由 Agent 观察）与参与者报告的 0–10 顺序生成 110 个候选类别，1 张无法辨认；训练与公开分发两项本人声明均同意，但未核验独立授权证据及详细范围。
-3. RUN03：参与者确认全部类别区间及五张优先疑问照片（3 张数字 7，2 张数字 10）的拍摄意图。无有效手形一张标记 reject/invalid；另一张较模糊的数字 1 保留待质量审核（pending）。独立标注者、正式核验标签及专业手形确认未完成，不能置 verified/pass。重新计算全部 111 张 SHA-256，与原记录一致；Excel 与三张核心 CSV 的字段、值、行数、编号、关联和状态一致性检查通过，累计 18 条日志。
+## 4. 复现与校验（嵌入 Python）
 
-受控证据由贡献者本地保管：统一登记工作簿、核心 CSV、逐图分析证据、本人确认记录、编号映射、缩略图、各轮脚本及日志、历史备份、校验结果。远端工作簿为按所供模板结构重建的兼容版本，并非原始模板二进制；正式字段未变。可由数据负责人在获准受控交接时核验。公开汇总见 [M003-provenance-summary.json](M003-provenance-summary.json)；公开一致性检查见 [validate_m003_summary.py](validate_m003_summary.py)。
+依赖 Python、Pillow、openpyxl。将下方代码保存到仓库根目录临时执行（不另存入仓库）。它验证公开副本、工作簿字段、来源、样本关联、标签与质量状态、目录类别、双哈希映射及数量；不能替代原件受控复核。
 
-## 交接与阻断
+```python
+from pathlib import Path
+from collections import Counter
+import hashlib, re
+from PIL import Image
+from openpyxl import load_workbook
 
-- 统一参与者、会次和样本正式编号：目前使用临时命名空间；避免跨成员重复分配。一个会次系推定，如发现分界再修订。
-- 数据治理角色：通过受控渠道取得 110 张待审核图片及本地证据（111 张原件含排除项），核验授权证据和保留/撤回条件、画面及元数据隐私，按规范独立标注和质量审核。重点复核保留的模糊照片、数字 7 和 10 的细节。仅在许可与隐私审核通过后另案公开指定的去标识化资产。
-- 后续正式分区以实际参与者为单位；本贡献的全部可用照片必须同分区，不能按 110 张独立个体随机拆分。
-- 本 PR 不增加原图、不执行数据划分、增强或训练，不宣称 G1 或正式数据集验收通过。合并仅确认采集与溯源阶段的公开交接记录。
+root = Path.cwd()
+book = load_workbook(root / "docs/dataset/M003-provenance-register.xlsx", read_only=True)
+assert book.sheetnames == ["使用说明", "样本台账", "采集批次", "处理日志", "字段规范"]
+def rows(name):
+    it = iter(book[name].values)
+    keys = next(it)
+    return [dict(zip(keys, row)) for row in it]
+samples = rows("样本台账")
+batches = rows("采集批次")
+events = rows("处理日志")
+assert len(samples) == 111 and len(batches) == 1
+assert len({r["sample_id"] for r in samples}) == 111
+assert len({r["event_id"] for r in events}) == len(events)
+seen, counts = set(), Counter()
+for r in samples:
+    assert r["batch_id"] == batches[0]["batch_id"]
+    assert r["source_status"] == "confirmed"
+    assert re.fullmatch(r"[0-9a-f]{64}", r["sha256"])
+    if r["quality_status"] == "reject":
+        assert r["label_status"] == "invalid"
+        continue
+    assert r["quality_status"] == r["label_status"] == "pending"
+    assert r["label"] is None and r["annotator_id"] is None
+    m = re.search(r"公开副本路径=([^；]+)；公开副本 SHA-256=([0-9a-f]{64})", r["notes"])
+    assert m
+    path = root / m[1]
+    assert path.stem == r["sample_id"]
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == m[2]
+    with Image.open(path) as im:
+        assert not im.getexif()
+        assert max(im.size) <= 1600
+        im.load()
+    seen.add(path)
+    counts[int(path.parent.name)] += 1
+assert len(seen) == 110 and len(samples) - len(seen) == 1
+assert seen == set((root / "data/intake/M003").rglob("*.jpg"))
+assert counts == Counter({0:10,1:15,2:10,3:11,4:10,5:8,6:10,7:12,8:7,9:6,10:11})
+print("PASS: 110 public images / 111 ledger rows / 1 excluded; pending independent review")
+```
 
-复现公开汇总一致性检查：从仓库根目录执行 `python docs/dataset/validate_m003_summary.py`。该检查只验证公开统计约束，不替代受控原件审计。
+## 5. 后续交接
+
+数据治理角色继续核实授权范围与治理要求，复核所有手形（重点7/10）、画面隐私和质量，统一正式编号，保留父子哈希映射。按真实参与者分区，M003 的所有合格样本进入同一分区。当前没有进行正式划分、增强或训练。
